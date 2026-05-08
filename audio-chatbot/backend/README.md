@@ -5,6 +5,9 @@
 - Endpoints:
   - `GET /health`
   - `POST /chat`
+  - `POST /stt/transcribe` (scaffold placeholder)
+  - `POST /tts/speak` (scaffold placeholder)
+  - `POST /voice/chat` (scaffold placeholder pipeline)
 
 ## Setup
 1. Create or activate the virtual environment:

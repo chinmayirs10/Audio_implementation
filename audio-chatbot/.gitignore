@@ -15,3 +15,9 @@ venv/
 # IDE
 .vscode/
 .idea/
+
+# Generated local audio files
+backend/storage/uploads/*
+backend/storage/outputs/*
+!backend/storage/uploads/.gitkeep
+!backend/storage/outputs/.gitkeep
